@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dmkyfjr2w2fju"]
+
+[ext_resource type="Script" uid="uid://bhrgp5n7jq8yf" path="res://Scenes/Player/player_1.gd" id="1_d3tlk"]
+[ext_resource type="Texture2D" uid="uid://dpua7voduskk8" path="res://Assets/Nairan/Designs - Base/PNGs/Nairan - Frigate - Base.png" id="2_wr8ns"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7fbtk"]
+size = Vector2(20, 26)
+
+[node name="Player1" type="CharacterBody2D" unique_id=2002437948]
+motion_mode = 1
+script = ExtResource("1_d3tlk")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=358619036]
+texture_filter = 1
+rotation = 1.5707964
+texture = ExtResource("2_wr8ns")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=268647849]
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_7fbtk")
