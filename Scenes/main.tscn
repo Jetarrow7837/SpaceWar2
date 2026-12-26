@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dg1nfkd1gie5y" path="res://Scenes/Space Background.png" id="1_jjgbg"]
 [ext_resource type="PackedScene" uid="uid://dmkyfjr2w2fju" path="res://Scenes/Player/player_1.tscn" id="2_bo1nx"]
+[ext_resource type="PackedScene" uid="uid://cmnen3u4724ys" path="res://Scenes/star.tscn" id="3_8gbba"]
 
 [node name="Main" type="Node2D" unique_id=1262004555]
 
@@ -11,3 +12,13 @@ centered = false
 
 [node name="Player1" parent="." unique_id=2002437948 instance=ExtResource("2_bo1nx")]
 position = Vector2(177, 285)
+
+[node name="Player2" parent="." unique_id=928793542 instance=ExtResource("2_bo1nx")]
+position = Vector2(177, 285)
+KEY_thrust = "p2_thrust"
+KEY_right = "p2_right"
+KEY_left = "p2_left"
+KEY_shoot = "p2_shoot"
+
+[node name="Star" parent="." unique_id=129016722 instance=ExtResource("3_8gbba")]
+position = Vector2(256, 256)
